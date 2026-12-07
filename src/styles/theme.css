@@ -1,0 +1,17 @@
+:root {
+  color-scheme: dark;
+  --color-background-primary: #0b0e18;
+  --color-background-secondary: #151a29;
+  --color-background-card: #191d2d;
+  --color-accent-primary: #8b5cf6;
+  --color-accent-secondary: #06b6d4;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a7a5b7;
+  --surface-glass: rgb(25 29 45 / 72%);
+  --surface-border: rgb(172 168 208 / 12%);
+  --surface-border-hover: rgb(139 92 246 / 44%);
+  --glow-purple: rgb(139 92 246 / 28%);
+  --glow-cyan: rgb(6 182 212 / 24%);
+}
